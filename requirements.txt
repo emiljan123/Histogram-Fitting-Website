@@ -1,0 +1,12 @@
+# -*- coding: utf-8 -*-
+"""
+Created on Mon Dec  1 20:41:42 2025
+
+@author: ellam
+"""
+
+streamlit
+pandas
+matplotlib
+numpy
+scipy
